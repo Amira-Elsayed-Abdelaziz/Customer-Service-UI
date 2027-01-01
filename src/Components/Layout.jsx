@@ -5,9 +5,9 @@ import InfoSidebar from "./layout/InfoSidebar"
 export default function Layout()
 {
    return (
-   <div className="flex flex-column justify-between">
+   <div className="grid grid-cols-12">
    <MainSidebar/>
-   <ChatsSidebar/>
+   {/* <ChatsSidebar/> */}
    <Chat/>
    <InfoSidebar/>
    </div>

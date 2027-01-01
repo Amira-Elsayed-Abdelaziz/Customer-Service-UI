@@ -1,15 +1,10 @@
 export default function MainSidebar() {
   return (
-    <div class="drawer drawer-open">
-      <input id="my-drawer-3" type="checkbox" class="drawer-toggle" />
+    <div class=" col-span-3 overflow-y-scroll h-[100vh]">
 
-      <div class="drawer-side">
-        <label
-          for="my-drawer-3"
-          aria-label="close sidebar"
-          class="drawer-overlay"
-        ></label>
-        <ul class="menu bg-base-200 min-h-full w-70 p-4">
+      <div class=" w-[100%]">
+        
+        <ul class="menu bg-base-200 min-h-full  p-4 w-[100%] bg-transparent">
           <label class="input">
             <svg
               class="h-[1em] opacity-50"
